@@ -142,7 +142,7 @@ export const pages = [
 
       <aside class="callout">
         <strong>Turn gems into USDC</strong>
-        <p>Players can use 1k gems to enter $1 paid matches to win USDC</p>
+        <p>Players can use 2k gems to enter $1 paid matches to win USDC</p>
       </aside>
 
       <h2>Gems per hour by Slimecoin balance</h2>
@@ -197,7 +197,7 @@ export const pages = [
 
       <h3>How volume is counted</h3>
 
-      <p>USDC matches add the buy-in amount. Gem matches add the USD-equivalent amount based on the 1 USDC = 1,000 gems conversion.</p>
+      <p>USDC matches, including those entered with gems, add the USDC buy-in amount. Gem-prize matches count 1,000 gems as $1 of gameplay volume, independently of the purchase rate of 2,000 gems per USDC.</p>
       </div>
     `,
   },
@@ -318,13 +318,13 @@ export const pages = [
 
       <h2>Fixed weekly prizes</h2>
 
-      <p>Each qualifying player receives the fixed USDC prize for their finishing position.</p>
+      <p>Each qualifying player receives a fixed prize for their finishing position. When claimed as gems, the USDC allocation below converts at 2,000 gems per USDC.</p>
 
       <table>
         <thead>
           <tr>
             <th>Final weekly rank</th>
-            <th>USDC prize</th>
+            <th>USDC allocation</th>
           </tr>
         </thead>
         <tbody>
